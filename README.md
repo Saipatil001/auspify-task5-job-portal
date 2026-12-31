@@ -2,9 +2,6 @@
 
 A web platform that connects job seekers with employers. Employers post jobs and review applicants, job seekers search and apply, and an admin manages the platform. Built as Task 5 of the Auspify Technologies Full Stack Development Internship.
 
-**Live demo:** <add your Vercel link>  
-**API:** <add your Render link>
-
 ## Features
 **Job seekers**
 - Search jobs by keyword, location, type, category, experience and minimum salary, with sorting and pagination
